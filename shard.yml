@@ -1,5 +1,5 @@
 name: google
-version: 3.5.0
+version: 3.5.1
 crystal: ">= 0.36.1"
 
 dependencies:
@@ -8,7 +8,7 @@ dependencies:
     version: ~> 2.0
   jwt:
     github: crystal-community/jwt
-    version: ~> 1.4
+    version: ">= 1.8"
 
 development_dependencies:
   webmock:
